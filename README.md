@@ -2,14 +2,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Grok](https://img.shields.io/badge/Built%20for-Grok-blue)](https://x.ai/grok)
-[![Skills](https://img.shields.io/badge/skills-11-blue)](skills/INDEX.md)
+[![Skills](https://img.shields.io/badge/skills-13-blue)](skills/INDEX.md)
 [![Stars](https://img.shields.io/github/stars/vmtomchuk-master/grok-kapital?style=social)](https://github.com/vmtomchuk-master/grok-kapital)
 
 **Autonomous AI Capital Operating System**
 
 AI agents that protect capital instead of burning it.
 
-A multi-agent framework + **11 ready-to-use skills** that optimize for **after-tax capital growth per owner hour** — not activity, not tokens.
+A multi-agent framework + **13 ready-to-use skills** that optimize for **after-tax capital growth per owner hour** — not activity, not tokens.
 
 Designed for **Grok**. Works with any agent that can read markdown.
 
@@ -18,7 +18,7 @@ Designed for **Grok**. Works with any agent that can read markdown.
 Most agent systems make you busier.  
 This one is designed to make you wealthier per hour of attention.
 
-## 11 Skills
+## 13 Skills
 
 | Skill | Purpose |
 |-------|---------|
@@ -33,6 +33,8 @@ This one is designed to make you wealthier per hour of attention.
 | harness-first | Strengthen the system |
 | checkable-result | Verifiable outputs |
 | weekly-review | Stay aligned |
+| kill-decision | Documented early kill |
+| owner-brief | Short high-signal update |
 
 → [Full index](skills/INDEX.md)
 
