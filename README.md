@@ -18,6 +18,9 @@ Designed for **Grok**. Works with any agent that can read markdown.
 Most agent systems make you busier.  
 This one is designed to make you wealthier per hour of attention.
 
+Read the full thinking behind the system:  
+**[Loops and Graphs: How to Stop Babysitting Capital Agents](docs/loops-and-graphs.md)**
+
 ## 13 Skills
 
 | Skill | Purpose |
