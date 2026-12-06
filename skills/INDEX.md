@@ -23,6 +23,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [decision-log](decision-log/) | After important choices | Structured, auditable decisions |
 | [local-model-agent](local-model-agent/) | Weaker hardware or small models | Reliable agents on limited resources |
 | [imac-2017-constraints](imac-2017-constraints/) | Older Macs ~4 GB GPU | Tight constraints for local agents |
+| [specialist-memory](specialist-memory/) | Multiple specialists | Keep memory local to each role |
 
 ## Sources of inspiration
 
@@ -31,6 +32,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Real multi-agent practice (parallel councils, independent critics)
 - Capital allocation discipline (evidence before spend)
 - Layered harness patterns (chief that routes, formal handoffs, three gates)
+- Orbital-style architecture (Chief + specialists + per-role memory + approval)
 - Local / small-model agent reliability patterns
 
 ## How to use with Grok
