@@ -14,6 +14,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [karpathy-loops](karpathy-loops/) | Before significant agent work | Think → Simple → Surgical → Verify |
 | [harness-first](harness-first/) | System feels fragile | Strengthen loops, memory, gates |
 | [checkable-result](checkable-result/) | Any task definition | Make outputs verifiable |
+| [weekly-review](weekly-review/) | Once per week | Stay aligned with capital goals |
 
 ## Sources of inspiration
 
