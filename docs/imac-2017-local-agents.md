@@ -1,4 +1,4 @@
-# Running Agents on iMac 2017 (approx. 4 GB GPU + 64 GB RAM)
+# Running Agents on iMac 2017 (Radeon Pro ~4 GB + 64 GB RAM)
 
 Practical notes for hardware in this class.
 
@@ -6,16 +6,17 @@ Practical notes for hardware in this class.
 
 | Component | What you have | Implication |
 |-----------|---------------|-------------|
+| GPU | Radeon Pro 560 / 570 / 580 (typical for 2017 iMac) | Older AMD GPU, limited modern acceleration |
 | GPU VRAM | ~4 GB | Only very small models fit fully on GPU |
-| System RAM | 64 GB | Enough for 7B–13B models on CPU / mixed |
-| Age | 2017 | No modern acceleration, slower inference |
+| System RAM | 64 GB | Enough for 7B–13B models mostly on CPU |
+| Age | 2017 | Slower inference, Metal support exists but is not ideal for large models |
 
-You can run useful local agents, but they will be slower and need tighter constraints than cloud models.
+You can run useful local agents, but they will be slower and need tighter constraints than cloud models. Most of the work will happen on the CPU.
 
 ## Recommended model sizes
 
 - **Best reliability / speed balance**: 7B–8B quantized (Q4 or Q5)
-- **Possible but slower**: 13B quantized on CPU + some GPU offload
+- **Possible but slower**: 13B quantized (mostly CPU, limited GPU offload)
 - **Avoid for agents**: 30B+ models (too slow for interactive or multi-step work)
 
 ## Agent patterns that work on this hardware
@@ -40,12 +41,14 @@ You can run useful local agents, but they will be slower and need tighter constr
 
 - **llama.cpp** or **Ollama** — simplest for macOS
 - Quantized GGUF models (Q4_K_M or similar)
-- Keep GPU layers low or zero if VRAM is only 4 GB
+- On Radeon Pro with only 4 GB VRAM: keep GPU layers low (or zero). Most inference will run on CPU.
+- Metal backend in llama.cpp can help a little, but do not expect big speedups.
 
 ## Relation to Grok Kapital OS
 
 Use the existing skills with tighter constraints:
 - `local-model-agent`
+- `imac-2017-constraints`
 - `checkable-result`
 - `karpathy-loops`
 - `three-gates`
@@ -55,7 +58,7 @@ The capital-protection and approval rules still apply even when the model is loc
 ## Quick experiment
 
 1. Install Ollama or llama.cpp.
-2. Pull a 7B–8B model.
+2. Pull a 7B–8B model (e.g. Llama-3.1-8B or Qwen2.5-7B quantized).
 3. Give it one narrow task from the Kapital skills (e.g. score one opportunity with the scorecard).
 4. Measure: did it finish? how many corrections? was the output checkable?
 
