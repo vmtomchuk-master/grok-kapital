@@ -21,6 +21,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [handoff](handoff/) | Passing work between agents | Clean, auditable handovers |
 | [three-gates](three-gates/) | Before external or costly actions | Source + Evidence + Action gates |
 | [decision-log](decision-log/) | After important choices | Structured, auditable decisions |
+| [local-model-agent](local-model-agent/) | Weaker hardware or small models | Reliable agents on limited resources |
 
 ## Sources of inspiration
 
@@ -29,6 +30,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Real multi-agent practice (parallel councils, independent critics)
 - Capital allocation discipline (evidence before spend)
 - Layered harness patterns (chief that routes, formal handoffs, three gates)
+- Local / small-model agent reliability patterns
 
 ## How to use with Grok
 
