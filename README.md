@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Grok](https://img.shields.io/badge/Built%20for-Grok-blue)](https://x.ai/grok)
-[![Skills](https://img.shields.io/badge/skills-7-blue)](skills/INDEX.md)
+[![Skills](https://img.shields.io/badge/skills-10-blue)](skills/INDEX.md)
 [![Stars](https://img.shields.io/github/stars/vmtomchuk-master/grok-kapital?style=social)](https://github.com/vmtomchuk-master/grok-kapital)
 
 **Autonomous AI Capital Operating System + Ready-to-use Skills Collection**
@@ -10,6 +10,8 @@
 A multi-agent framework and a set of battle-tested skills that turn capital allocation into a disciplined, evidence-driven process.
 
 Designed for **Grok**. Useful for any solo builder who wants agents that protect capital instead of burning it.
+
+> Built and actively developed for the **Grok for Builders** program.
 
 ## The Problem
 
@@ -19,9 +21,9 @@ Kapital OS optimizes for one thing:
 
 > **After-tax capital growth per owner hour and per euro invested.**
 
-## Skills Collection (the most useful part)
+## Skills Collection
 
-All skills are markdown. Copy any folder and use it immediately.
+10 ready-to-use skills. All markdown. Copy and use immediately with Grok.
 
 | Skill | What it does |
 |-------|--------------|
@@ -32,6 +34,9 @@ All skills are markdown. Copy any folder and use it immediately.
 | **cheap-test** | Design the smallest real-market signal |
 | **provenance** | Force evidence → finding → reason chain |
 | **anti-busywork** | Explicit permission to WAIT |
+| **karpathy-loops** | Think → Simple → Surgical → Verify |
+| **harness-first** | Strengthen the system, not just the model |
+| **checkable-result** | Make every output verifiable |
 
 → Full index: [skills/INDEX.md](skills/INDEX.md)
 
@@ -60,33 +65,30 @@ git clone https://github.com/vmtomchuk-master/grok-kapital.git
 cd grok-kapital
 ```
 
-1. Open `skills/INDEX.md`
+1. Open [skills/INDEX.md](skills/INDEX.md)
 2. Pick a skill and paste its `SKILL.md` into Grok
 3. Or start with `GOAL.md` + `skills/run-cycle/SKILL.md`
+4. For real daily use: see [routines/grok-bot-daily.md](routines/grok-bot-daily.md)
 
 ## What's included
 
-- 7 ready-to-use skills
+- 10 ready-to-use skills
 - 5 agent role definitions
 - KPI stages and gates
-- Schemas, templates, examples
+- Schemas, templates, examples, checklists
+- Grok Bot routine
 - Architecture diagram
-- Simple Python demo
+- Practical getting-started and real-work guides
 
 ## Project Structure
 
 ```
 grok-kapital/
 ├── skills/                  ← start here
-│   ├── INDEX.md
-│   ├── run-cycle/
-│   ├── opportunity-scorecard/
-│   ├── capital-protection/
-│   ├── parallel-council/
-│   ├── cheap-test/
-│   ├── provenance/
-│   └── anti-busywork/
 ├── agents/
+├── routines/                ← Grok Bot daily
+├── checklists/
+├── templates/
 ├── examples/
 ├── docs/
 └── ...
@@ -98,4 +100,4 @@ MIT — use, adapt, and build on this freely.
 
 ---
 
-**Built for the Grok for Builders program.**
+**Actively developed for the Grok for Builders program.**
