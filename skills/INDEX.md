@@ -17,6 +17,8 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [weekly-review](weekly-review/) | Once per week | Stay aligned with capital goals |
 | [kill-decision](kill-decision/) | Evidence says stop | Documented early kill |
 | [owner-brief](owner-brief/) | End of cycle or approval | Short high-signal update |
+| [chief-router](chief-router/) | Multiple specialists | Routes work, never executes |
+| [handoff](handoff/) | Passing work between agents | Clean, auditable handovers |
 
 ## Sources of inspiration
 
@@ -24,6 +26,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Andrew Ng (directing workflow, reviewing work)
 - Real multi-agent practice (parallel councils, independent critics)
 - Capital allocation discipline (evidence before spend)
+- Layered harness patterns (chief that routes, formal handoffs)
 
 ## How to use with Grok
 
