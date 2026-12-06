@@ -15,6 +15,8 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [harness-first](harness-first/) | System feels fragile | Strengthen loops, memory, gates |
 | [checkable-result](checkable-result/) | Any task definition | Make outputs verifiable |
 | [weekly-review](weekly-review/) | Once per week | Stay aligned with capital goals |
+| [kill-decision](kill-decision/) | Evidence says stop | Documented early kill |
+| [owner-brief](owner-brief/) | End of cycle or approval | Short high-signal update |
 
 ## Sources of inspiration
 
