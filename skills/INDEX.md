@@ -19,6 +19,8 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [owner-brief](owner-brief/) | End of cycle or approval | Short high-signal update |
 | [chief-router](chief-router/) | Multiple specialists | Routes work, never executes |
 | [handoff](handoff/) | Passing work between agents | Clean, auditable handovers |
+| [three-gates](three-gates/) | Before external or costly actions | Source + Evidence + Action gates |
+| [decision-log](decision-log/) | After important choices | Structured, auditable decisions |
 
 ## Sources of inspiration
 
@@ -26,7 +28,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Andrew Ng (directing workflow, reviewing work)
 - Real multi-agent practice (parallel councils, independent critics)
 - Capital allocation discipline (evidence before spend)
-- Layered harness patterns (chief that routes, formal handoffs)
+- Layered harness patterns (chief that routes, formal handoffs, three gates)
 
 ## How to use with Grok
 
