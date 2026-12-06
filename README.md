@@ -9,7 +9,8 @@
 
 A multi-agent framework that turns capital allocation into a disciplined, evidence-driven process.
 
-Designed to run on **Grok** (Grok Build + Grok Bot).
+Designed to run on **Grok** (Grok Build + Grok Bot).  
+Useful for any solo builder, founder, or capital allocator who wants AI agents that protect capital instead of burning it.
 
 ## The Problem
 
@@ -47,34 +48,43 @@ DISCOVER → RESEARCH → HYPOTHESIS → CHEAP REAL-MARKET TEST
 | **Compliance** | Legal, tax, platform rules, regulatory constraints |
 | **Critic** | Independent verification with fresh context |
 
-## Quick Start
+## What's included
+
+- Ready-to-use agent role definitions
+- Skills: `run-cycle`, `opportunity-scorecard`, `capital-protection`
+- KPI stages and gates (`kpi.md`)
+- Schemas for opportunities and tasks
+- Example opportunity file
+- Simple Python demo of verdict logic
+
+## Quick Start with Grok
 
 1. Clone the repo
    ```bash
    git clone https://github.com/vmtomchuk-master/grok-kapital.git
    cd grok-kapital
    ```
-2. Read `GOAL.md` and `agents/`
-3. Use the agent definitions with Grok Bot or Grok Build
-4. Follow the cycle. Respect the approval gate.
+2. Open Grok (or Grok Bot)
+3. Paste the content of any file from `agents/` or `skills/` as a system prompt or skill
+4. Start with `GOAL.md` + `skills/run-cycle/SKILL.md`
+5. Use `examples/OPP-EXAMPLE.md` as a template for your first opportunity
 
 ## Project Structure
 
 ```
 grok-kapital/
-├── GOAL.md                 # Strategic goal (owner-controlled)
+├── GOAL.md
+├── kpi.md
 ├── README.md
-├── LICENSE
 ├── agents/
-│   ├── orchestrator.md
-│   ├── scout.md
-│   ├── economist.md
-│   ├── compliance.md
-│   └── critic.md
-├── skills/                  # Reusable skills for Grok
-├── board/                   # Task graph, cycles, results
-├── memory/                  # Decisions, opportunities, research
-└── approvals/               # Owner approval gate
+├── skills/
+│   ├── run-cycle/
+│   ├── opportunity-scorecard/
+│   └── capital-protection/
+├── board/schema/
+├── examples/
+├── demo/
+└── ...
 ```
 
 ## Why Grok?
@@ -86,7 +96,7 @@ This framework is built to leverage Grok's strengths:
 
 ## Status
 
-Public Grok-native version of the private Kapital-OS system.  
+Public, generalized version of a private capital operating system.  
 Active development. Contributions welcome.
 
 ## License
