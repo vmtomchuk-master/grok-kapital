@@ -2,15 +2,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Grok](https://img.shields.io/badge/Built%20for-Grok-blue)](https://x.ai/grok)
-[![Status](https://img.shields.io/badge/status-active-success)]()
+[![Skills](https://img.shields.io/badge/skills-7-blue)](skills/INDEX.md)
 [![Stars](https://img.shields.io/github/stars/vmtomchuk-master/grok-kapital?style=social)](https://github.com/vmtomchuk-master/grok-kapital)
 
-**Autonomous AI Capital Operating System**
+**Autonomous AI Capital Operating System + Ready-to-use Skills Collection**
 
-A multi-agent framework that turns capital allocation into a disciplined, evidence-driven process.
+A multi-agent framework and a set of battle-tested skills that turn capital allocation into a disciplined, evidence-driven process.
 
-Designed to run on **Grok** (Grok Build + Grok Bot).  
-Useful for any solo builder, founder, or capital allocator who wants AI agents that protect capital instead of burning it.
+Designed for **Grok**. Useful for any solo builder who wants agents that protect capital instead of burning it.
 
 ## The Problem
 
@@ -19,6 +18,22 @@ Most AI agent systems optimize for activity, tokens, or content volume.
 Kapital OS optimizes for one thing:
 
 > **After-tax capital growth per owner hour and per euro invested.**
+
+## Skills Collection (the most useful part)
+
+All skills are markdown. Copy any folder and use it immediately.
+
+| Skill | What it does |
+|-------|--------------|
+| **run-cycle** | Full capital cycle: discover → test → decide |
+| **opportunity-scorecard** | 14-criteria score (0–70) before you invest time |
+| **capital-protection** | Approval gate for any spend |
+| **parallel-council** | Scout + Economist + Compliance in parallel → Critic |
+| **cheap-test** | Design the smallest real-market signal |
+| **provenance** | Force evidence → finding → reason chain |
+| **anti-busywork** | Explicit permission to WAIT |
+
+→ Full index: [skills/INDEX.md](skills/INDEX.md)
 
 ## The Cycle
 
@@ -38,66 +53,44 @@ DISCOVER → RESEARCH → HYPOTHESIS → CHEAP REAL-MARKET TEST
 | **Anti-busywork** | If nothing high-value exists — WAIT. Do not invent work |
 | **Owner time budget** | 4–5 hours/week. Everything else is automated |
 
-## Agent Roles
+## Quick Start
 
-| Role | Responsibility |
-|------|----------------|
-| **Orchestrator** | Decomposes goals, prioritizes, synthesizes, creates next tasks |
-| **Scout** | Market, competitors, channels, demand |
-| **Economist** | Unit economics, LTV/CAC, after-tax view, kill thresholds |
-| **Compliance** | Legal, tax, platform rules, regulatory constraints |
-| **Critic** | Independent verification with fresh context |
+```bash
+git clone https://github.com/vmtomchuk-master/grok-kapital.git
+cd grok-kapital
+```
+
+1. Open `skills/INDEX.md`
+2. Pick a skill and paste its `SKILL.md` into Grok
+3. Or start with `GOAL.md` + `skills/run-cycle/SKILL.md`
 
 ## What's included
 
-- Ready-to-use agent role definitions
-- Skills: `run-cycle`, `opportunity-scorecard`, `capital-protection`
-- KPI stages and gates (`kpi.md`)
-- Schemas for opportunities and tasks
-- Example opportunity file
-- Simple Python demo of verdict logic
-
-## Quick Start with Grok
-
-1. Clone the repo
-   ```bash
-   git clone https://github.com/vmtomchuk-master/grok-kapital.git
-   cd grok-kapital
-   ```
-2. Open Grok (or Grok Bot)
-3. Paste the content of any file from `agents/` or `skills/` as a system prompt or skill
-4. Start with `GOAL.md` + `skills/run-cycle/SKILL.md`
-5. Use `examples/OPP-EXAMPLE.md` as a template for your first opportunity
+- 7 ready-to-use skills
+- 5 agent role definitions
+- KPI stages and gates
+- Schemas, templates, examples
+- Architecture diagram
+- Simple Python demo
 
 ## Project Structure
 
 ```
 grok-kapital/
-├── GOAL.md
-├── kpi.md
-├── README.md
-├── agents/
-├── skills/
+├── skills/                  ← start here
+│   ├── INDEX.md
 │   ├── run-cycle/
 │   ├── opportunity-scorecard/
-│   └── capital-protection/
-├── board/schema/
+│   ├── capital-protection/
+│   ├── parallel-council/
+│   ├── cheap-test/
+│   ├── provenance/
+│   └── anti-busywork/
+├── agents/
 ├── examples/
-├── demo/
+├── docs/
 └── ...
 ```
-
-## Why Grok?
-
-This framework is built to leverage Grok's strengths:
-- Long-running agents (Grok Bot)
-- Structured reasoning and tool use (Grok Build)
-- Direct collaboration with the builder
-
-## Status
-
-Public, generalized version of a private capital operating system.  
-Active development. Contributions welcome.
 
 ## License
 
