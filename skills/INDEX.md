@@ -24,6 +24,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [local-model-agent](local-model-agent/) | Weaker hardware or small models | Reliable agents on limited resources |
 | [imac-2017-constraints](imac-2017-constraints/) | Older Macs ~4 GB GPU | Tight constraints for local agents |
 | [specialist-memory](specialist-memory/) | Multiple specialists | Keep memory local to each role |
+| [harness-audit](harness-audit/) | After failures or weekly | Find the highest-leverage harness fix |
 
 ## Sources of inspiration
 
@@ -33,6 +34,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Capital allocation discipline (evidence before spend)
 - Layered harness patterns (chief that routes, formal handoffs, three gates)
 - Orbital-style architecture (Chief + specialists + per-role memory + approval)
+- Harness engineering building blocks (guides, sensors, loops, graphs)
 - Local / small-model agent reliability patterns
 
 ## How to use with Grok
