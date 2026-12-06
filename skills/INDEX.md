@@ -25,6 +25,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [imac-2017-constraints](imac-2017-constraints/) | Older Macs ~4 GB GPU | Tight constraints for local agents |
 | [specialist-memory](specialist-memory/) | Multiple specialists | Keep memory local to each role |
 | [harness-audit](harness-audit/) | After failures or weekly | Find the highest-leverage harness fix |
+| [token-discipline](token-discipline/) | Every handoff and specialist call | Reduce token spend without losing quality |
 
 ## Sources of inspiration
 
