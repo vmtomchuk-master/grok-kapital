@@ -22,6 +22,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [three-gates](three-gates/) | Before external or costly actions | Source + Evidence + Action gates |
 | [decision-log](decision-log/) | After important choices | Structured, auditable decisions |
 | [local-model-agent](local-model-agent/) | Weaker hardware or small models | Reliable agents on limited resources |
+| [imac-2017-constraints](imac-2017-constraints/) | Older Macs ~4 GB GPU | Tight constraints for local agents |
 
 ## Sources of inspiration
 
