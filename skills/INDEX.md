@@ -26,6 +26,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [specialist-memory](specialist-memory/) | Multiple specialists | Keep memory local to each role |
 | [harness-audit](harness-audit/) | After failures or weekly | Find the highest-leverage harness fix |
 | [token-discipline](token-discipline/) | Every handoff and specialist call | Reduce token spend without losing quality |
+| [security-review](security-review/) | Before external or costly actions | Check sources, exposure, and blast radius |
 
 ## Sources of inspiration
 
@@ -36,6 +37,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Layered harness patterns (chief that routes, formal handoffs, three gates)
 - Orbital-style architecture (Chief + specialists + per-role memory + approval)
 - Harness engineering building blocks (guides, sensors, loops, graphs)
+- Security and integrity considerations for agent systems
 - Local / small-model agent reliability patterns
 
 ## How to use with Grok
