@@ -1,45 +1,46 @@
 # Grok Kapital OS
 
+**AI agents that protect and grow capital — not just act.**
+
+Open-source multi-agent operating system for capital allocation, research, and decision-making with built-in protection, verification, and memory.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Grok](https://img.shields.io/badge/Built%20for-Grok-blue)](https://x.ai/grok)
-[![Skills](https://img.shields.io/badge/skills-13-blue)](skills/INDEX.md)
-[![Stars](https://img.shields.io/github/stars/vmtomchuk-master/grok-kapital?style=social)](https://github.com/vmtomchuk-master/grok-kapital)
+[![Skills](https://img.shields.io/badge/skills-22-blue)](skills/INDEX.md)
 
-**Autonomous AI Capital Operating System**
+## The Problem
 
-AI agents that protect capital instead of burning it.
+Most AI agent setups optimize for activity.
 
-A multi-agent framework + **13 ready-to-use skills** that optimize for **after-tax capital growth per owner hour** — not activity, not tokens.
+They research, write, and execute — but have weak checks, no durable memory of past mistakes, and no hard limits on spending time or money. The result is busywork, repeated errors, and capital wasted on low-value actions.
 
-Designed for **Grok**. Works with any agent that can read markdown.
+## The Solution
 
-## Why it exists
+Grok Kapital OS turns agents into a disciplined capital system:
 
-Most agent systems make you busier.  
-This one is designed to make you wealthier per hour of attention.
+- **Independent Critic** reviews work on a fresh context
+- **Approval gates** before any spend or irreversible action
+- **Per-specialist memory** so roles stay sharp
+- **Token discipline** and narrow handoffs
+- **22 ready-to-use skills** covering the full cycle
 
-Read the full thinking behind the system:  
-**[Loops and Graphs: How to Stop Babysitting Capital Agents](docs/loops-and-graphs.md)**
+The goal is not more output. The goal is better capital outcomes per hour of owner attention.
 
-## 13 Skills
+## Who It's For
 
-| Skill | Purpose |
-|-------|---------|
-| run-cycle | Full capital cycle |
-| opportunity-scorecard | Score ideas 0–70 |
-| capital-protection | Approval gate for spend |
-| parallel-council | Multi-agent review |
-| cheap-test | Smallest real signal |
-| provenance | Evidence chain |
-| anti-busywork | Permission to WAIT |
-| karpathy-loops | Think → Simple → Verify |
-| harness-first | Strengthen the system |
-| checkable-result | Verifiable outputs |
-| weekly-review | Stay aligned |
-| kill-decision | Documented early kill |
-| owner-brief | Short high-signal update |
+- Individual investors and researchers using agents
+- Small teams or funds that want auditable agent work
+- Developers building agent systems who need protection and memory out of the box
 
-→ [Full index](skills/INDEX.md)
+## What's Included
+
+| Component | Description |
+|-----------|-------------|
+| 22 Skills | Ready-to-use markdown skills (copy into any agent) |
+| Architecture | Chief + specialists + approval model |
+| Docs | Loops & graphs, harness patterns, token efficiency, local models |
+| Examples | Cycle templates, diagrams, prompts |
+
+→ [Full skills index](skills/INDEX.md)
 
 ## Quick Start
 
@@ -47,12 +48,17 @@ Read the full thinking behind the system:
 git clone https://github.com/vmtomchuk-master/grok-kapital.git
 ```
 
-Paste any `skills/*/SKILL.md` into Grok and start.
+1. Read [docs/commercial.md](docs/commercial.md) for positioning and offerings.
+2. Start with the `run-cycle` or `capital-protection` skill.
+3. See [examples/](examples/) for concrete cycles.
 
-For daily automation see [examples/grok-bot-prompt.md](examples/grok-bot-prompt.md).
+## Commercial Path
 
-## Built for Grok for Builders
+The core is open source (MIT).  
+Paid offerings (skill packs, implementation, hosted options) are outlined in [docs/commercial.md](docs/commercial.md).
 
-Actively developed. MIT licensed.
+## Status
 
-**If this is useful — star the repo.** Feedback and issues welcome.
+Actively developed. Built for real capital discipline, not demos.
+
+**Star the repo if this is useful.** Issues and feedback welcome.
