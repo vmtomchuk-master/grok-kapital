@@ -27,6 +27,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [harness-audit](harness-audit/) | After failures or weekly | Find the highest-leverage harness fix |
 | [token-discipline](token-discipline/) | Every handoff and specialist call | Reduce token spend without losing quality |
 | [security-review](security-review/) | Before external or costly actions | Check sources, exposure, and blast radius |
+| [idle-capital-review](idle-capital-review/) | Weekly or after cycles | Find and release unused capital |
 
 ## Sources of inspiration
 
@@ -38,6 +39,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Orbital-style architecture (Chief + specialists + per-role memory + approval)
 - Harness engineering building blocks (guides, sensors, loops, graphs)
 - Security and integrity considerations for agent systems
+- Capital control patterns (access ≠ unrestricted control, idle capital visibility)
 - Local / small-model agent reliability patterns
 
 ## How to use with Grok
