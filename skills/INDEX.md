@@ -33,6 +33,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [spec-clarify](spec-clarify/) | When ambiguity exists | Ask only high-leverage questions |
 | [spec-plan](spec-plan/) | After specification is accepted | Minimal approach + risks |
 | [spec-tasks](spec-tasks/) | After plan is accepted | Ordered, checkable tasks |
+| [clean-room-rebuild](clean-room-rebuild/) | Understand or recreate a black-box feature | Evidence → SPEC.md → verify loop |
 
 ## Sources of inspiration
 
@@ -46,6 +47,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 - Security and integrity considerations for agent systems
 - Capital control patterns (access ≠ unrestricted control, idle capital visibility)
 - Spec-Driven Development (GitHub Spec Kit patterns)
+- REA-style clean-room evidence loops
 - Local / small-model agent reliability patterns
 
 ## How to use with Grok
@@ -54,4 +56,4 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 2. Paste `SKILL.md` content as a system prompt or skill
 3. Or tell Grok: "Use the run-cycle skill"
 
-See also [docs/spec-driven-agents.md](../docs/spec-driven-agents.md) for the full Spec-Driven flow adapted for agents.
+See also [docs/spec-driven-agents.md](../docs/spec-driven-agents.md) and [docs/rea-inspired-patterns.md](../docs/rea-inspired-patterns.md).
