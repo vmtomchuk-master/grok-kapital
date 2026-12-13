@@ -34,6 +34,7 @@ All skills in one place. Copy any folder into your Grok / Claude / Cursor skills
 | [spec-plan](spec-plan/) | After specification is accepted | Minimal approach + risks |
 | [spec-tasks](spec-tasks/) | After plan is accepted | Ordered, checkable tasks |
 | [clean-room-rebuild](clean-room-rebuild/) | Understand or recreate a black-box feature | Evidence → SPEC.md → verify loop |
+| [risk-first-trading](../docs/risk-first-trading-bot.md) | Designing low-risk trading systems | Survival-first bot architecture with hard risk walls |
 
 ## Sources of inspiration
 
